@@ -9,9 +9,25 @@
 # Diagrams
 ```mermaid
 graph TD;
-6-->2;
-2-->1;
-2-->3;
-3-->4;
-3-->5;
+A-->B
+B-->C
+C-->B
+D-->C
+D-->A
 ```
+
+# Alerts
+> [!Note]
+Text
+
+> [!Tip]
+Text
+
+> [!Important]
+Text
+
+> [!Warning]
+Text
+
+> [!Caution]
+Text
